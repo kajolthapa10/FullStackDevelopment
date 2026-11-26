@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title> LearninGo </title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body> 
+	<header class="site-header">
+	 <nav> 
+	 	<a href="#" class="logo"> LearninGo </a>
+	 	<ul class ="navlinks"> 
+	 		<li> <a href= "#courses"> Courses </a> </li>
+	 		<li> <a href= "#materials"> Materials </a> </li>
+	 		<li> <a href= "#multimedia"> Multimedia </a> </li>
+	 		<li> <a href= "#announcement"> Announcements </a> </li>
+	 		<li> <a href= "#contact"> Contact </a> </li>
+	 	</ul>
+	 </nav>
+	</header>
+
+	<main>
+		<div> 
+			<section class="hero">
+				<figure> 
+					<img src="images/Studying.jpg" alt="Students studying in collaborative form."height= "800">
+					<figcaption> Students collaborating on academic resources at LearninGo.</figcaption>
+				</figure>
+
+
+				<div class="hero-text"> 
+					<p class="eyebrow"> Academic Portal</p> 
+					<h1> Welcome to the student learning platform. ||LearninGo </h1>
+					<p> Access curated lectures, notes, recorded workshops and tutorials in an organized space. </p>
+					<a href="#courses" class="button"> Browse Courses </a>
+				</div>
+			</section>
+
+			<!-- Section ONE-->
+			<section class ="gallery" id="courses"> 
+				<article class ="feature"> 
+					<img src ="images/webdev.jpg" alt="Web Development Diagram" >
+					<div class="body">  
+						<p class="meta"> <span> 01 </span> 5CS045 WebDev</p>
+						<a href = "#materials" class ="link"> View Resources </a>
+					</div>
+				</article>
+
+
+				<article class ="card"> 
+					<img src ="images/database.jpg" alt="Database Management Diagram" >
+					<div class="body">  
+						<p class="meta"> <span> 02</span> 5CS021 Database Management</p>
+						<a href = "#materials" class ="link" > View Resources </a>
+					</div>
+				</article>
+
+
+				<article class ="card"> 
+					<img src ="images/OOP.jpg" alt="Object Oriented Programming Diagram" >
+					<div class="body">  
+						<p class="meta"> <span> 03</span> 5CS022 Object Oriented Programming</p>
+						<a href = "#materials" class ="link" > View Resources </a>
+					</div>
+				</article>
+
+
+				<article class ="card"> 
+					<img src ="images/Math.jpg" alt="Mathematics Diagram" >
+					<div class="body">  
+						<p class="meta"> <span> 04</span> 5CS023 Mathematics</p>
+						<a href = "#materials" class ="link" > View Resources </a>
+					</div>
+				</article>
+			</section> 
+		
+
+		<!-- Section TWO  -->
+      <section class ="materials-sec" id="materials">
+      	<h2> Quick Study Materials</h2>
+      	<p> Downloaod weekly workshops and tutorilas as well as the guides prepared from the  lecturers:</p>
+      	<ul class="materials-list"> 
+      		<li> <a href ="#"> Week1: Semantic Tags </a> </li>
+      		<li> <a href="#" > Week2: CSS </a> </li>
+      		<li> <a href ="#"> Week3: JS </a> </li>
+      		<li> <a href="#" > Week4: Backend </a> </li>    
+      	</ul>  
+       </section>
+
+       <!--Section3 -->
+       <section class="multimedia-sec" id  ="multimedia">
+       	<h2> Recorded Lectured and Audios </h2>
+
+       	<article class ="media-card">
+       		<h3> Video Tutorial: Responsive Web Layouts</h3>
+       		<p> Watch this short video to understand basics of responsive web  layouting. </p>
+       		<video controls width ="100%"> 
+       			<source src = "media/video/vid.mp4" type ="video/mp4">
+       			Your browser does not support this video. 
+       		</video>
+       	</article>
+
+       	<article class="media-card">
+       		<h3> Audio Podcats: A constructive roadmap</h3>
+       		<p> Listen to this exclusive road map guide to get clarity for your upcoming semester.</p> 
+       		<audio controls> 
+       			<source src ="media/audio/podcast.mp3" type="audio/mpeg">
+       				Your browser doesnot support this audio.
+       		</audio> 
+       	</article>
+       </section>
+       </div>
+
+       <aside class="sidebar" id="announcement"> 
+       	<h2> Announcements </h2>
+       	<article>  
+       		<h3> Week 1 workshop submission </h3>
+       		<p> Deploy your work to Herald server.</p>
+       	</article>
+       </aside>
+	</main>
+
+	<!--Footer -->
+	<footer class ="footer" id ="contact">
+		<p> Contact: learninGo@edu.np | 9800000000 </p>
+		<p> &copy; 2026 LearninGo. All rights reserved. </p>
+	</footer>
+</body>
+</html>
